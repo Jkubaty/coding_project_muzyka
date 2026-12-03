@@ -41,6 +41,33 @@ class Database_Music():
         self.conn.execute(DDL_Musics)
         self.conn.execute(DDL_MUSIC_TRACK)
 
+    #def test(self, title: str):
+     #   Po_nazwie = """
+      #  SELECT * from playlist_tracks WHERE title = ?;
+       # """
+        #wynik = self.conn.execute(Po_nazwie, (title,)).fetchone()
+        #return wynik
+    def displaywithtimeinmins(self):
+        query = """
+            SELECT
+                t.track_id,
+                p.name AS playlist,
+                t.title,
+                t.artist,
+                ROUND(t.duration_sec / 60.0, 2) AS duration_min,
+                t.rating
+            FROM playlist_tracks AS t
+            JOIN playlists AS p ON p.playlist_id = t.playlist_id
+            ORDER BY p.name, t.track_id;
+        """
+        rows = self.conn.execute(query).fetchall()
+
+        for row in rows:
+            print(f"{row['track_id']:>3} | {row['playlist']:<15} | "
+                  f"{row['title']:<25} | {row['artist']:<20} | "
+                  f"{row['duration_min']:>6} min | {row['rating']}★")
+        return rows
+
     def save_playlists(self, name: str, descrition: str, tracks: list[dict]) -> int:
         with self.conn:
             cur = self.conn.execute(
@@ -109,6 +136,24 @@ class Database_Music():
         """
 
         rows = self.conn.execute(sql, (min_tracks,)).fetchall()
+        return [dict(row) for row in rows]
+
+    def get_playlist_rating_statistics(self) -> list[dict]:
+        sql = """
+            SELECT
+                p.playlist_id,
+                p.name,
+                COUNT(pt.track_id) AS tracks_count,
+                COALESCE(AVG(pt.rating), 0) AS average_rating
+            FROM playlists AS p
+            LEFT JOIN playlist_tracks AS pt
+                ON p.playlist_id = pt.playlist_id
+            GROUP BY p.playlist_id, p.name
+            HAVING COUNT(pt.track_id) > 0
+            ORDER BY average_rating DESC;
+        """
+
+        rows = self.conn.execute(sql).fetchall()
         return [dict(row) for row in rows]
 
     def search_tracks_safe(

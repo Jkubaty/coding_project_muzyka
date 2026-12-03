@@ -65,3 +65,60 @@ cursor = conn.execute(
 count = cursor.fetchone()[0]
 
 print("Liczba utworów w bazie:", count)
+
+#if db.test("Smells Like Teen Spirit"):
+ #   print("Istnieje taki utwor")
+#else:
+#    print("Nie Istnieje taki")
+
+db.displaywithtimeinmins()
+
+conn.execute(
+    "SELECT * FROM playlists WHERE playlist_id = ?",
+    (playlist_id,)
+)
+conn.execute(
+    f"SELECT * FROM playlists WHERE playlist_id = {playlist_id}"
+)
+playlist_id = db.save_playlists(
+    "Autotest",
+    "Test analityki",
+    [
+        {"title": "Test 1", "artist": "Autor A", "duration_seconds": 120, "rating": 5},
+        {"title": "Test 2", "artist": "Autor B", "duration_seconds": 180, "rating": 3}
+    ]
+)
+results = db.get_playlist_statistics(2)
+playlist = next(row for row in results if row["playlist_id"] == playlist_id)
+
+assert playlist["tracks_count"] == 2
+assert playlist["total_duration"] == 300
+assert playlist["average_rating"] == 4.0
+
+rating_results = db.get_playlist_rating_statistics()
+rating_playlist = next(row for row in rating_results if row["playlist_id"] == playlist_id)
+
+assert rating_playlist["tracks_count"] == 2
+assert rating_playlist["average_rating"] == 4.0
+
+with db.conn:
+    db.conn.execute("DELETE FROM playlists WHERE playlist_id = ?", (playlist_id,))
+
+print("Dziala analityka")
+
+try:
+    db.save_playlists(
+        "Test",
+        "Test",
+        [
+            {"title": "Utwor1", "artist": "Autor", "duration_seconds": 180, "rating": 5},
+            {"title": "Utwor2", "artist": "Autor", "duration_seconds": 200, "rating": 6}
+        ]
+    )
+except sqlite3.IntegrityError:
+    pass
+result = db.conn.execute(
+    "SELECT COUNT(*) FROM playlists WHERE name = ?",
+    ("Test",)
+).fetchone()[0]
+print("Dziala ostatnie")
