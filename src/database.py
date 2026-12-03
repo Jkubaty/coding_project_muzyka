@@ -112,7 +112,7 @@ class Database_Music():
         return [dict(row) for row in rows]
 
     def search_tracks_safe(
-            conn: sqlite3.Connection,
+            self,
             phrase: str,
             sort_by: str = "track_id",
     ) -> list[sqlite3.Row]:
@@ -125,4 +125,16 @@ class Database_Music():
             f"ORDER BY {sort_by} ASC;"
         )
         params = {"pattern": f"%{phrase}%"}
-        return conn.execute(sql, params).fetchall()
+        return self.conn.execute(sql, params).fetchall()
+    def search_by_rating(self, rate: int):
+        searching_rating = (
+            "SELECT title, artist, duration_sec, rating"
+            "FROM playlist_tracks"
+            "WHERE rating LIKE :rate "
+            "ORDER BY title ASC"
+        )
+        cursor = self.conn.execute(searching_rating, {rate: int})
+        return cursor.fetchall()
+
+asd=Database_Music()
+

@@ -65,3 +65,4 @@ cursor = conn.execute(
 count = cursor.fetchone()[0]
 
 print("Liczba utworów w bazie:", count)
+print(Database_Music.search_by_rating(self=db, rate=4))

@@ -5,8 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="3ef68a97-69b3-48cf-b23c-f09009321613" name="Changes" comment="Merge branch 'main' of https://github.com/Jkubaty/coding_project_muzyka&#10;&#10;# Conflicts:&#10;#&#9;.gitignore&#10;database2">
-      <change beforePath="$PROJECT_DIR$/.idea/Pythontest2.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/Pythontest2.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/worker.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/data/playlists.json" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/src/database.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/database.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test_database.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/test_database.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -44,69 +47,69 @@
     &quot;assignee&quot;: &quot;HubertHoma&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/Jkubaty/coding_project_muzyka.git&quot;,
-    &quot;accountId&quot;: &quot;901d1fcb-b020-496d-ab0f-11564a60f500&quot;
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Jkubaty/coding_project_muzyka.git",
+    "accountId": "d7a0597f-d177-419d-b950-d6e8b18c0b7f"
   }
-}</component>
+}]]></component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
+      <entry key="MS100" value="7.217849469901234E-6" />
+      <entry key="MS500" value="0.09899217630715118" />
+      <entry key="S2" value="0.9689018615988498" />
+      <entry key="S5" value="1.8469138656286765" />
+      <entry key="S10" value="2.34071298650717" />
+      <entry key="S30" value="2.7584017501924607" />
+      <entry key="S60" value="2.8781433875959355" />
+      <entry key="M2" value="3.04408385276196" />
+      <entry key="M5" value="4.773338178571662" />
+      <entry key="M10" value="10.590350968352988" />
+      <entry key="M15" value="19.569248034840502" />
+      <entry key="M30" value="55.59739455267389" />
+      <entry key="H1" value="132.22336743867848" />
+      <entry key="H2" value="263.1721329179582" />
+      <entry key="H4" value="438.95874999059976" />
+      <entry key="D1" value="780.92673293229" />
+      <entry key="W1" value="876.5164795356413" />
+    </decayedCancelled>
+    <decayedSelected>
       <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0" />
       <entry key="S2" value="1.0" />
       <entry key="S5" value="1.0" />
       <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0000011249123124" />
-      <entry key="S60" value="1.002047397825373" />
-      <entry key="M2" value="1.1101311254823" />
-      <entry key="M5" value="2.821234863887594" />
-      <entry key="M10" value="8.650726163102462" />
-      <entry key="M15" value="17.64698539005006" />
-      <entry key="M30" value="53.71144059788699" />
-      <entry key="H1" value="130.36030785159372" />
-      <entry key="H2" value="261.3088797994872" />
-      <entry key="H4" value="437.07294811242485" />
-      <entry key="D1" value="778.9606227351727" />
-      <entry key="W1" value="874.5219141877161" />
-    </decayedCancelled>
-    <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="1.7619759328680897E-192" />
-      <entry key="S5" value="1.9879249698003303E-77" />
-      <entry key="S10" value="4.458615222021088E-39" />
-      <entry key="S30" value="1.6460444753584836E-13" />
-      <entry key="S60" value="4.096644421369974E-7" />
-      <entry key="M2" value="6.999491906199323E-4" />
-      <entry key="M5" value="0.07410746568862019" />
-      <entry key="M10" value="0.408070321139602" />
-      <entry key="M15" value="0.8180879454226297" />
-      <entry key="M30" value="2.240617115572715" />
-      <entry key="H1" value="5.60295480592729" />
-      <entry key="H2" value="12.786840391898034" />
-      <entry key="H4" value="23.298136552291417" />
-      <entry key="D1" value="43.502152426150886" />
-      <entry key="W1" value="49.00111564297436" />
+      <entry key="S30" value="1.0000000000001452" />
+      <entry key="S60" value="1.0000003848179269" />
+      <entry key="M2" value="1.0006783909233083" />
+      <entry key="M5" value="1.073185891378578" />
+      <entry key="M10" value="1.4055250741303436" />
+      <entry key="M15" value="1.814682639375055" />
+      <entry key="M30" value="3.235948947794947" />
+      <entry key="H1" value="6.597115082036984" />
+      <entry key="H2" value="13.780175062012109" />
+      <entry key="H4" value="24.292063511448767" />
+      <entry key="D1" value="44.500262296108495" />
+      <entry key="W1" value="50.00081148657776" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.5743491774985174" />
-      <entry key="MS500" value="0.8950250709279725" />
-      <entry key="S2" value="0.9726549474122855" />
-      <entry key="S5" value="0.9889709163809315" />
-      <entry key="S10" value="0.9944701686732144" />
-      <entry key="S30" value="0.9981544249158456" />
-      <entry key="S60" value="1.001113544744134" />
-      <entry key="M2" value="1.1101563316610514" />
-      <entry key="M5" value="2.893925906040093" />
-      <entry key="M10" value="9.055822715447318" />
-      <entry key="M15" value="18.460471125286816" />
-      <entry key="M30" value="55.94444046583354" />
-      <entry key="H1" value="135.954006635789" />
-      <entry key="H2" value="274.0858609029013" />
-      <entry key="H4" value="460.3621160468581" />
-      <entry key="D1" value="822.4598538591556" />
-      <entry key="W1" value="923.5225537446315" />
+      <entry key="MS100" value="2.1438918753236333E-4" />
+      <entry key="MS500" value="0.2374113526379316" />
+      <entry key="S2" value="1.434468082892698" />
+      <entry key="S5" value="2.5270808693663747" />
+      <entry key="S10" value="3.151637070414026" />
+      <entry key="S30" value="3.687220978287801" />
+      <entry key="S60" value="3.8413976658564772" />
+      <entry key="M2" value="4.025891020496216" />
+      <entry key="M5" value="5.8377691404870236" />
+      <entry key="M10" value="11.989231116522406" />
+      <entry key="M15" value="21.376885221200833" />
+      <entry key="M30" value="58.82450962297318" />
+      <entry key="H1" value="138.81061957081127" />
+      <entry key="H2" value="276.94214546172134" />
+      <entry key="H4" value="463.2416930171194" />
+      <entry key="D1" value="825.4240483495163" />
+      <entry key="W1" value="926.5168112670971" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -383,9 +386,10 @@
     <option name="LAST_COMMIT_MESSAGE" value="Merge branch 'main' of https://github.com/Jkubaty/coding_project_muzyka&#10;&#10;# Conflicts:&#10;#&#9;.gitignore&#10;database2" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/pythonproject2$models.coverage" NAME="models Coverage Results" MODIFIED="1793899386563" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
+    <SUITE FILE_PATH="coverage/coding_project_muzyka12$database.coverage" NAME="database Coverage Results" MODIFIED="1795711627141" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
     <SUITE FILE_PATH="coverage/pythonproject2$storage.coverage" NAME="storage Coverage Results" MODIFIED="1793218079800" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
     <SUITE FILE_PATH="coverage/pythonproject2$services.coverage" NAME="services Coverage Results" MODIFIED="1792085189937" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
+    <SUITE FILE_PATH="coverage/coding_project_muzyka12$test_database.coverage" NAME="test_database Coverage Results" MODIFIED="1795710921494" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
     <SUITE FILE_PATH="coverage/coding_project_muzyka$main.coverage" NAME="main Coverage Results" MODIFIED="1793282792213" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
     <SUITE FILE_PATH="coverage/pythonproject2$main.coverage" NAME="main Coverage Results" MODIFIED="1793894723189" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
   </component>
