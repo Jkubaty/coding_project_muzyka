@@ -4,11 +4,8 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3ef68a97-69b3-48cf-b23c-f09009321613" name="Changes" comment="Merge branch 'main' of https://github.com/Jkubaty/coding_project_muzyka&#10;&#10;# Conflicts:&#10;#&#9;.gitignore&#10;database2">
-      <change beforePath="$PROJECT_DIR$/.idea/Pythontest2.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/Pythontest2.iml" afterDir="false" />
+    <list default="true" id="3ef68a97-69b3-48cf-b23c-f09009321613" name="Changes" comment="Merge branch 'main' of https://github.com/Jkubaty/coding_project_muzyka&#10;&#10;# Conflicts:&#10;#&#9;.gitignore&#10;worker">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test_database.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/test_database.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test_manager.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/test_manager.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/worker.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/worker.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -55,61 +52,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.00000001161055" />
-      <entry key="MS500" value="1.0289765645033468" />
-      <entry key="S2" value="1.7819862025349402" />
-      <entry key="S5" value="2.720482365196654" />
-      <entry key="S10" value="3.2651682421862906" />
-      <entry key="S30" value="3.7806433606877965" />
-      <entry key="S60" value="4.087211128930894" />
-      <entry key="M2" value="4.456717956668172" />
-      <entry key="M5" value="6.065644547300969" />
-      <entry key="M10" value="11.43849124902192" />
-      <entry key="M15" value="19.968074480074904" />
-      <entry key="M30" value="55.10296564106309" />
-      <entry key="H1" value="131.15898268433634" />
-      <entry key="H2" value="262.0816049291331" />
-      <entry key="H4" value="438.36594912801877" />
-      <entry key="D1" value="782.1545394203256" />
-      <entry key="W1" value="878.3925768484098" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000000043003" />
+      <entry key="S5" value="1.000065069939703" />
+      <entry key="S10" value="1.0162297770950661" />
+      <entry key="S30" value="1.8180780751248768" />
+      <entry key="S60" value="3.953781000501597" />
+      <entry key="M2" value="7.420910406012556" />
+      <entry key="M5" value="13.216899800396897" />
+      <entry key="M10" value="20.17268980271343" />
+      <entry key="M15" value="27.416434135781188" />
+      <entry key="M30" value="56.36478215227646" />
+      <entry key="H1" value="126.61551168968886" />
+      <entry key="H2" value="256.7828649034003" />
+      <entry key="H4" value="438.36545208841505" />
+      <entry key="D1" value="803.0805430681935" />
+      <entry key="W1" value="906.9319720120855" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="6.661080033446297E-212" />
-      <entry key="S5" value="3.3839026514707746E-85" />
-      <entry key="S10" value="5.817132155518481E-43" />
-      <entry key="S30" value="8.348553042270887E-15" />
-      <entry key="S60" value="9.225992400846027E-8" />
-      <entry key="M2" value="3.321688684186124E-4" />
-      <entry key="M5" value="0.055002056282900925" />
-      <entry key="M10" value="0.35155517239648465" />
-      <entry key="M15" value="0.7406942641335573" />
-      <entry key="M30" value="2.131999719500162" />
-      <entry key="H1" value="5.465461840801594" />
-      <entry key="H2" value="12.628975414194075" />
-      <entry key="H4" value="23.153871736271327" />
-      <entry key="D1" value="43.457141075892274" />
-      <entry key="W1" value="48.993869416765094" />
+      <entry key="MS500" value="4.6650355183739753E-85" />
+      <entry key="S2" value="8.264445854377365E-22" />
+      <entry key="S5" value="3.68880328079669E-9" />
+      <entry key="S10" value="6.0735519103706425E-5" />
+      <entry key="S30" value="0.03930802626103556" />
+      <entry key="S60" value="0.19850346779289257" />
+      <entry key="M2" value="0.46721634458879047" />
+      <entry key="M5" value="1.0544938401138813" />
+      <entry key="M10" value="1.7288525640662114" />
+      <entry key="M15" value="2.2391529860403763" />
+      <entry key="M30" value="3.6555825416962024" />
+      <entry key="H1" value="6.8414963922113685" />
+      <entry key="H2" value="13.842976639150917" />
+      <entry key="H4" value="24.52977671323742" />
+      <entry key="D1" value="45.94668805103572" />
+      <entry key="W1" value="51.911504947438964" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="9.1488024136927E-7" />
-      <entry key="MS500" value="0.07196550189347774" />
-      <entry key="S2" value="1.0978339062323634" />
-      <entry key="S5" value="2.302684337664647" />
-      <entry key="S10" value="3.016788768139577" />
-      <entry key="S30" value="3.6866880616431" />
-      <entry key="S60" value="4.038511443502146" />
-      <entry key="M2" value="4.432081075486503" />
-      <entry key="M5" value="6.10963688712735" />
-      <entry key="M10" value="11.78248862300772" />
-      <entry key="M15" value="20.70126762033531" />
-      <entry key="M30" value="57.22604836319046" />
-      <entry key="H1" value="136.6145806711508" />
-      <entry key="H2" value="274.70042517558284" />
-      <entry key="H4" value="461.5106989515673" />
-      <entry key="D1" value="825.6087274077207" />
-      <entry key="W1" value="927.3859652767089" />
+      <entry key="MS100" value="1.0037672347319792E-8" />
+      <entry key="MS500" value="0.025137761591934864" />
+      <entry key="S2" value="0.3981820248564696" />
+      <entry key="S5" value="0.6919450569013681" />
+      <entry key="S10" value="0.847685325118718" />
+      <entry key="S30" value="1.7867246376853072" />
+      <entry key="S60" value="4.095957513901104" />
+      <entry key="M2" value="7.841612099241573" />
+      <entry key="M5" value="14.240072786681477" />
+      <entry key="M10" value="21.87872502834654" />
+      <entry key="M15" value="29.636550326400542" />
+      <entry key="M30" value="60.005349574648996" />
+      <entry key="H1" value="133.44406249238193" />
+      <entry key="H2" value="270.61411615086945" />
+      <entry key="H4" value="462.88523561459766" />
+      <entry key="D1" value="849.024059454126" />
+      <entry key="W1" value="958.8429605675354" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -352,7 +349,15 @@
       <option name="project" value="LOCAL" />
       <updated>1795110204541</updated>
     </task>
-    <option name="localTasksCounter" value="21" />
+    <task id="LOCAL-00021" summary="Merge branch 'main' of https://github.com/Jkubaty/coding_project_muzyka&#10;&#10;# Conflicts:&#10;#&#9;.gitignore&#10;worker">
+      <option name="closed" value="true" />
+      <created>1796317720293</created>
+      <option name="number" value="00021" />
+      <option name="presentableId" value="LOCAL-00021" />
+      <option name="project" value="LOCAL" />
+      <updated>1796317720293</updated>
+    </task>
+    <option name="localTasksCounter" value="22" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -383,7 +388,8 @@
     <MESSAGE value="Merge branch 'main' of https://github.com/Jkubaty/coding_project_muzyka&#10;&#10;# Conflicts:&#10;#&#9;.gitignore&#10;zeszly tydzien" />
     <MESSAGE value="Merge branch 'main' of https://github.com/Jkubaty/coding_project_muzyka&#10;&#10;# Conflicts:&#10;#&#9;.gitignore&#10;database" />
     <MESSAGE value="Merge branch 'main' of https://github.com/Jkubaty/coding_project_muzyka&#10;&#10;# Conflicts:&#10;#&#9;.gitignore&#10;database2" />
-    <option name="LAST_COMMIT_MESSAGE" value="Merge branch 'main' of https://github.com/Jkubaty/coding_project_muzyka&#10;&#10;# Conflicts:&#10;#&#9;.gitignore&#10;database2" />
+    <MESSAGE value="Merge branch 'main' of https://github.com/Jkubaty/coding_project_muzyka&#10;&#10;# Conflicts:&#10;#&#9;.gitignore&#10;worker" />
+    <option name="LAST_COMMIT_MESSAGE" value="Merge branch 'main' of https://github.com/Jkubaty/coding_project_muzyka&#10;&#10;# Conflicts:&#10;#&#9;.gitignore&#10;worker" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/pythonproject2$models.coverage" NAME="models Coverage Results" MODIFIED="1793899386563" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
