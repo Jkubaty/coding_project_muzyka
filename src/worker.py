@@ -71,5 +71,3 @@ class PlaybackWorker:
         def snapshot(self) -> int:
             with self._lock:
                 return self._value
-
-
