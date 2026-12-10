@@ -10,6 +10,7 @@ class ScrobbleRecorder:
         self._db_path = db_path
         self._batch_size = batch_size
         self._inbox = queue.Queue(maxsize=20)
+        self._writer = BatchDbWriter(db_path, batch_size)
         self._alerts = queue.Queue()
         self._workers = []
         self._errors = 0
@@ -96,3 +97,35 @@ class ScrobbleRecorder:
 
         for worker in self._workers:
             worker.join()
+
+    def shutdown(self) -> None:
+        for _ in self._workers:
+            self._inbox.put(_STOP)
+        for t in self._workers:
+            t.join(timeout=2.0)
+        self._writer.stop()
+
+class BatchDbWriter:
+    def _run(self) -> None:
+        conn = sqlite3.connect(self._db_path, timeout=5.0)
+        batch: list[tuple[int, str]] = []
+        try:
+            while True:
+                try:
+                    item = self._inbox.get(timeout=self._flush_every)
+                except queue.Empty:
+                    item = None
+
+                if item is _STOP:
+                    break
+
+                if item is not None:
+                    batch.append(item)
+
+                full = len(batch) >= self._batch_size
+                if batch and (item is None or full):
+                    self._flush(conn, batch)
+
+            self._flush(conn, batch)
+        finally:
+            conn.close()
