@@ -7,6 +7,7 @@ class PlaybackWorker:
         self._interval = interval
         self._stop_event = threading.Event()
         self._skip_event = threading.Event()
+        self._events = queue.Queue()
         self._pending = queue.Queue()
         self._alerts = queue.Queue()
         self._current_track = None
@@ -41,6 +42,14 @@ class PlaybackWorker:
                 with self._lock:
                     self._current_progress += 1
                     self._total_listened += 1
+
+            with self._lock:
+                listened = self._current_progress
+
+            self._events.put({
+                "track_id": track.track_id,
+                "listened_seconds": listened
+            })
 
     def add_track(self, track) -> None:
         self._pending.put(track)
